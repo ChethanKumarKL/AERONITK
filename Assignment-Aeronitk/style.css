@@ -1,0 +1,393 @@
+*{
+    font-family: Montserrat, Roboto, Arial, Helvetica, sans-serif;
+    margin: 0;
+    box-sizing: border-box;
+}
+.nav-bar{
+    height: 7rem;
+    background-color: #0006;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    position: fixed;
+    z-index: 9999;
+    width: 100%;
+}
+.nav-bar-links{
+    margin-left: 35%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav-bar-link{
+    font-size: 1.25rem;
+    color: #fff;
+    font-weight:500;
+    letter-spacing: 1px;
+    text-decoration: none;
+    cursor: pointer;
+    margin-left: 5%;
+}
+.nav-bar-link:hover{
+    color: #2983E6;
+}
+#home{
+    color: #2983E6;
+    font-weight: bold;
+}
+.nav-bar-button{
+    border-radius: 0.5rem;
+    color: #FFF;
+    height: 3rem;
+    padding: 0.625rem;
+    border: 2px solid #3e7da6;
+    background-color: #3e93ce;
+    font-size: 1.25rem;
+    cursor: pointer;
+    margin-left: 10%;
+    width: 10rem;
+}
+.nav-bar-button:hover{
+    color: #3E7Da6;
+}
+.nav-logo-border{
+    width: 8rem; 
+    height: 8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-logo{
+    background-image: url('Aero_NITK_logo.png');
+    background-size: cover;
+    width: 7rem; 
+    height: 6rem;
+}
+.nav-logo:hover{
+    cursor: pointer;
+}
+.Hero-Section{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 0;
+    padding-top: 125px;
+    background-color: darkslategrey;
+    background-image: url('herobackground.png');
+    background-size: cover;
+    opacity: 0.7;
+}
+.Hero-Section::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+.Hero-Container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    
+}
+.Hero-Title{
+    color: #fff;
+    font-weight: 900;
+    line-height: 1.1;
+    gap: 0.2em;
+    width: 100%;
+    font-family: Orbitron, sans-serif;
+    font-size: 10rem;
+    animation: hero-titles 1s  forwards;
+}
+
+.Hero-Subtitle{
+    font-family: Montserrat, sans-serif;
+    font-weight: 600;
+    letter-spacing: .3em;
+    color: #fff;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 1.5rem;
+    animation: hero-titles 1s ease-out 1s  both;
+}
+.about-content{
+    margin-left: 10%;
+    margin-right: 10%;
+    height: 60vh;
+}
+.about-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10%;
+}
+.about-para{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.about-heading{
+    font-size: 3rem;
+    font-family: Montserrat, sans-serif;
+    margin-bottom: 2%;
+}
+.about-para{
+    font-family: Inter, sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+        line-height: 3rem;
+    letter-spacing: .2rem;
+    color: #1f1f1f;
+    margin-bottom: 30px;
+    width: 80%;
+}
+.about-image{
+    height: 30rem;
+    width: 130rem;
+    background-image: url('about-image.png');
+    background-size:cover;
+}
+.about-btn{
+    height: 3.5rem;
+    font-size: 1.5rem;
+    background-color: #3E7Da6;
+    color: white;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    border-style: hidden;
+    cursor: pointer;
+}
+.about-btn:hover{
+    border-style: solid;
+    border-color:#3E7Da6;
+    color: #3E7Da6;
+    background-color: white;
+}
+.journey{
+    background-color: black;
+}
+
+.timeline {
+    position: relative;
+    width: 80%;
+    margin: 100px auto;
+    background-color: black;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: #1e90ff;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    top: 40px;
+    right: -8px;
+    width: 16px;
+    height: 16px;
+    background: #1e90ff;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #1e90ff;
+}
+
+.timeline-item {
+    width: 50%;
+    padding: 40px;
+    position: relative;
+}
+
+.left {
+    left: 0;
+    text-align: right;
+
+}
+
+.right {
+    left: 50%;
+}
+
+.content {
+    background: rgb(13 13 13);
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #1e1f1f;
+    color: white;
+    height: 250px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.content:hover{
+    border: 1px solid rgb(16, 203, 241);
+}
+
+
+.right::before {
+    left: -8px;
+}
+
+.date {
+    color: rgb(40 124 217);
+    font-family: Tahoma;
+    font-size: 28px;
+}
+
+.content h2 {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 31px;
+}
+
+.content p {
+    font-family: Tahoma;
+    font-size: 22px;
+}
+
+.contact-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 50rem;
+    width: 30%;
+    margin-left: 35%;
+}
+
+.form-heading{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 3rem;
+    margin: 2rem;
+    width: 90%;
+}
+.main-heading{
+    font-size: 2rem;
+    font-weight: bold;
+}
+.Sub-Heading{
+    font-size: 3rem;
+    font-weight: 400;
+}
+.name-entry{
+    height: 3rem;
+    margin: 2rem;
+   width: 90%;
+   display: flex;
+   align-items: center;
+   justify-content:space-between;
+}
+.Name-box{
+   border-radius: 0.5rem;
+    height: 100%;
+    width: 45%;
+    border-color: #d0d5dd;
+    font-size: 1.5rem;
+    border-style: solid;
+}
+.mail{
+    height: 3rem;
+    margin: 2rem;
+    width: 90%;
+}
+.mail-address{
+    border-radius: 0.5rem;
+    height: 100%;
+    width: 100%;
+    border-color: #d0d5dd;
+    font-size: 1.5rem;
+    border-style: solid;
+
+}
+.msg-container{
+    height: 10rem;
+    margin: 2rem;
+    width: 90%;
+}
+.msg{
+    border-radius: 0.5rem;
+    height: 100%;
+    width: 100%;
+    font-size: 1rem;
+    border-color: #d0d5dd;
+    font-size: 1.5rem;
+
+}
+
+.submit{
+    height: 3.5rem;
+    border-radius: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+    background-color: #4497D2;
+    color: white;
+    border-color: #d0d5dd;
+    width: 100%;
+    margin-top: 4px;
+    border-style: none;
+}
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1C1C1C;
+    height: 25rem;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+ul{
+    margin-left: 4rem;
+    color: white;
+    font-size: 1.5rem;
+}
+li:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.top:hover{
+    cursor:auto;
+    text-decoration: none;
+}
+.top{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 1rem;
+}
+.footer-logo{
+    background-image: url('Aero_NITK_logo.png');
+    background-size: cover;
+    height: 14rem;
+    width: 15rem;
+}
+@keyframes hero-titles {
+    from{
+        opacity: 0;
+        transform: translateY(-10rem);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+
